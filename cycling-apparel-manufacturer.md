@@ -8,7 +8,7 @@ route: /cycling-apparel-manufacturer
 
 # Cycling Apparel Manufacturer for DTC Brands and Amateur Race Teams
 
-> Italian-source chamois. ΔE ≤1.5 within-batch sublimation. Full 6-SKU kit from one factory in one PO. Custom cycling jerseys, bib shorts with multi-density chamois, long-sleeve thermal, bib tights, wind vests, and warmer bundles cut-and-sewn under one project manager. MOQ 300 baseline per SKU, 220 cross-SKU one PO under the Cycling Team Pack.
+> Italian-source chamois. ΔE ≤1.5 within-batch sublimation. Full 6-SKU kit from one factory in one PO. Custom cycling jerseys, bib shorts with multi-density chamois, long-sleeve thermal, bib tights, wind vests, and warmer bundles cut-and-sewn under one project manager. MOQ 100 pcs per style per color.
 
 ## S1: Hero (C+D) [full-bleed hero]
 
@@ -22,7 +22,7 @@ route: /cycling-apparel-manufacturer
 - Italian-source chamois · 3-density 80/60/40 kg/m³
 - ΔE ≤ 1.5 within-batch sublimation
 - 6-SKU full kit · one PM · one PO
-- MOQ 300 baseline · 220 cross-SKU Team Pack
+- MOQ 100 pcs / style / color
 
 **CTA pair**:
 - Primary (red solid): "Send Your Cycling Tech-Pack or Design Brief" → `#inquiry-form`
@@ -195,7 +195,7 @@ Bullets:
 - **Pain h3**: "Four vendors, $8,500, six months, sixty percent unhappy"
 - **Pain body**: "Amateur club organizer assembled the 2024 kit via 4 vendors: Vietnam jerseys + bibs, Yiwu vest + warmers, local screen-printer for sponsor logos (peeled after 4 washes), drop-ship winter tights (different navy, different stretch). Four navy shades in the group photo. $8,500 spent, six months sourcing, 60% of riders unhappy."
 - **Solution h3**: "Our fix"
-- **Solution body**: "Single PM, single PO across all 6 SKUs. Same dye batch + same fabric mill for matching-color SKUs. Cycling Team Pack MOQ: 50 jerseys + 50 bibs + 30 long-sleeve + 30 tights + 30 vests + 30 warmer bundles = 220 cross-SKU one PO. Summer Q1, shoulder Q2, winter Q3 — same color story across all three deliveries."
+- **Solution body**: "Single PM, single PO across all 6 SKUs. Same dye batch + same fabric mill for matching-color SKUs. The Cycling Team Pack runs the whole six-SKU kit as one engineered program on one PO, at the same MOQ of 100 pcs per style per color. Summer Q1, shoulder Q2, winter Q3 — same color story across all three deliveries."
 
 **Image slot**: 3 grapesjs images:
 - Row 1: `query=cycling-chamois-pad-cutaway&w=560&h=400`
@@ -210,7 +210,7 @@ Bullets:
 
 **H2**: "Get a Cycling Kit Spec Match in 24 Hours"
 
-**Sub**: "Send your design brief or tech-pack. Name your discipline and kit composition. We confirm fabric, MOQ split, and lead time within one business day."
+**Sub**: "Send your design brief or tech-pack. Name your discipline and kit composition. We confirm fabric, MOQ, and lead time within one business day."
 
 **CTA**: "Request 24-Hour Cycling Kit Spec Match" → `#inquiry-form` with smooth-scroll JS per build-rules §9.
 
@@ -229,7 +229,7 @@ Bullets:
 **Card 1: OEM (Cut-and-Sew)**
 - Positioning: "Your tech-pack, our cut-and-sew lines, full custom control."
 - Spec bullets:
-  - MOQ 300 baseline / SKU
+  - MOQ 100 pcs / style / color
   - 35-42 day lead time
   - 1-piece sample USD 45 (waived after first PO)
   - AQL 2.5 pre-shipment
@@ -239,7 +239,7 @@ Bullets:
 **Card 2: ODM (Cycling-Cut Block Patterns)**
 - Positioning: "40+ cycling-cut block patterns. You customize color, sublimation art, sponsor logos."
 - Spec bullets:
-  - MOQ 200 / SKU
+  - MOQ 100 pcs / style / color
   - 30-35 day lead time
   - 1-piece sample USD 45
   - Pattern royalty waived
@@ -249,7 +249,7 @@ Bullets:
 **Card 3: Private Label**
 - Positioning: "Our cycling blanks (jerseys, bibs, vests), your hangtag, care label, sponsor placement."
 - Spec bullets:
-  - MOQ 100 / style
+  - MOQ 100 pcs / style / color
   - 14-21 day lead time
   - Existing blank library
   - Fastest market entry
@@ -259,7 +259,7 @@ Bullets:
 **Card 4: Cycling Team Pack — CYCLING-ONLY** (visually distinguished: brand-yellow #FCD34D 3px top border + "CYCLING-ONLY" ribbon)
 - Positioning: "One factory, one PM, one PO across the full 6-SKU annual kit. Single dye batch, single sublimation pass, single QC sign-off across summer / shoulder / winter."
 - Spec bullets:
-  - **MOQ split (cross-SKU)**: 50 jerseys + 50 bibs + 30 long-sleeve + 30 tights + 30 vests + 30 warmer bundles = **220 pieces cross-SKU one PO** (vs 300 baseline single-SKU)
+  - **MOQ**: 100 pcs / style / color on every SKU in the kit — same as single-SKU orders, no separate Team Pack tier
   - **Multi-season delivery**: summer kit Q1 (jersey + bib + warmers) / shoulder kit Q2 (long-sleeve + vest) / winter kit Q3 (tights)
   - Single PM + single account + single invoice
   - Same dye batch + same fabric mill for matching-color SKUs
@@ -281,7 +281,7 @@ Bullets:
 **Sub**: "Five steps. Two are cycling-specific. None are negotiable."
 
 **Step 1: Design brief or tech-pack intake** (1-2 days)
-Submit design brief, sketch, or tech-pack + sponsor logo files (vector preferred: .ai, .eps, .svg) + Pantone references. We confirm chamois availability, sublimation line capacity, fabric in stock, and quote per-SKU MOQ split. For team kits we ask about discipline, rider headcount, sponsor brand standards, and season opener date.
+Submit design brief, sketch, or tech-pack + sponsor logo files (vector preferred: .ai, .eps, .svg) + Pantone references. We confirm chamois availability, sublimation line capacity, fabric in stock, and confirm MOQ per style and color. For team kits we ask about discipline, rider headcount, sponsor brand standards, and season opener date.
 
 **Step 2: Chamois fit try-on** (3-5 days) **[CYCLING-SPECIFIC]**
 Pre-bulk: 1 bib short sample produced with chamois in spec. Shipped to your captain or lead rider for an actual ride try-on (≥2 hr). Pass criterion: zero sit-bone pressure complaint, zero cover-fabric pilling, zero perimeter shift. Most factories skip rider try-on entirely.
@@ -312,9 +312,9 @@ Cut-and-sew across dedicated lines (sublimation + chamois integration + cut-sew)
 **Group A: For DTC cycling brands (ICP-C)**
 
 **Q1: What's the MOQ for a single cycling SKU like a flagship jersey or bib short?**
-A: 300 pieces per SKU baseline (split across XS-XXL from that 300, not multiplied per size). 200/SKU on ODM block patterns. 100/style on Private Label. For a full multi-SKU capsule, ask about the Cycling Team Pack rule — 220 pieces cross-SKU one PO.
+A: 100 pieces per style per color (split across XS-XXL from that 100, not multiplied per size). The same MOQ applies on OEM, ODM block patterns, Private Label, and every SKU inside a Cycling Team Pack.
 
-**Q2: Can I order 1 sample to test before committing to a 300-piece bulk?**
+**Q2: Can I order 1 sample to test before committing to a 100-piece bulk?**
 A: Yes. 1-piece sample, USD 45 fee, 5 working days when fabric is in stock. Sample fee waived after first bulk PO. You can sample any of the 6 cycling SKUs before deciding (jersey, bib, long-sleeve, tight, vest, warmers).
 
 **Q3: How do I verify the chamois is actually Italian-source and not generic Asian foam relabeled?**
@@ -328,8 +328,8 @@ A: Same dye batch + same fabric mill across matching-color SKUs. Before bulk we 
 **Q5: I don't have a tech-pack — I have a team design brief, sponsor logo files, and a rider headcount. Can you still produce my team kit?**
 A: Yes. ODM is the entry path: 40+ cycling-cut block patterns (race-fit jersey, gravel-fit jersey, bib short with Italian-source chamois, bib tight, vest, warmers). You provide color, sublimation art, sponsor logos, rider sizes. We cut-sew and sublimate against the block pattern. No formal tech-pack required.
 
-**Q6: How does the Cycling Team Pack work — what's the actual MOQ split?**
-A: Cycling Team Pack is our cycling-only program for full team kits. MOQ split: 50 jerseys + 50 bibs + 30 long-sleeve + 30 tights + 30 vests + 30 warmer bundles = 220 cross-SKU one PO (vs 300 baseline single-SKU). One PM, one PO number, one invoice, same dye batch across matching-color SKUs. Multi-season delivery: summer Q1, shoulder Q2, winter Q3 — all under one master spec.
+**Q6: How does the Cycling Team Pack actually work?**
+A: Cycling Team Pack is our cycling-only program for full team kits. MOQ is 100 pcs per style per color on each SKU in the kit — the same as a single-SKU order. One PM, one PO number, one invoice, same dye batch across matching-color SKUs. Multi-season delivery: summer Q1, shoulder Q2, winter Q3 — all under one master spec.
 
 **Q7: My team has sponsor logos with brand-standards tolerance. What's your registration accuracy?**
 A: ±1mm tolerance on sponsor-logo placement, verified per piece pre-shipment. Before bulk we measure registration on the 6-piece cross-SKU sample pull and confirm sign-off against your sponsor's brand-standards file (if you can share it). Sponsor cancellations from logo drift are a specific failure mode we engineer out.
