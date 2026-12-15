@@ -12,20 +12,12 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/f3e60b147637eb718cde31982ebcdc58.webp",
       "tags": [
         {
-          "slug": "golf-fabric-4",
+          "slug": "golf-fabric",
           "name": "Golf Fabric"
         },
         {
           "slug": "golf-fabrics",
           "name": "Golf Fabrics"
-        },
-        {
-          "slug": "golf-fabric",
-          "name": "Golf Fabric"
-        },
-        {
-          "slug": "golf-fabric-2",
-          "name": "Golf Fabric"
         },
         {
           "slug": "golf-polo",
@@ -34,10 +26,6 @@
         {
           "slug": "golf-fabrics-26",
           "name": "Golf Fabrics 26"
-        },
-        {
-          "slug": "golf-fabric-3",
-          "name": "Golf Fabric"
         },
         {
           "slug": "lightweight-golf",
@@ -100,15 +88,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/761f6df9ed224a65366353159d52f682.webp",
       "tags": [
         {
-          "slug": "heat-seal-3",
-          "name": "Heat Seal"
-        },
-        {
           "slug": "heat-seal",
-          "name": "Heat Seal"
-        },
-        {
-          "slug": "heat-seal-2",
           "name": "Heat Seal"
         },
         {
@@ -146,7 +126,7 @@
           "name": "Stitching Guide"
         },
         {
-          "slug": "flatlock-seam-2",
+          "slug": "flatlock-seam",
           "name": "Flatlock Seam"
         },
         {
@@ -197,10 +177,6 @@
         },
         {
           "slug": "logo-printing",
-          "name": "Logo Printing"
-        },
-        {
-          "slug": "logo-printing-2",
           "name": "Logo Printing"
         }
       ],
@@ -264,7 +240,7 @@
           "name": "Seamless vs Cut-Sew"
         },
         {
-          "slug": "cut-sew-2",
+          "slug": "cut-sew",
           "name": "Cut & Sew"
         },
         {
@@ -340,10 +316,6 @@
           "name": "Luxury Italy"
         },
         {
-          "slug": "italy-oem-2",
-          "name": "Italy OEM"
-        },
-        {
           "slug": "italy-oem-premium",
           "name": "Italy Premium"
         }
@@ -378,7 +350,7 @@
           "name": "Custom Gymwear"
         },
         {
-          "slug": "low-moq-2",
+          "slug": "low-moq",
           "name": "Low MOQ"
         }
       ],
@@ -400,7 +372,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/a9acbf96-b5ef-486a-9542-ad7009b17b81.png",
       "tags": [
         {
-          "slug": "perf-fabric-2",
+          "slug": "perf-fabric",
           "name": "Perf Fabric"
         },
         {
@@ -408,7 +380,7 @@
           "name": "Perf Fabrics"
         },
         {
-          "slug": "dri-fit-2",
+          "slug": "dri-fit",
           "name": "Dri-FIT"
         },
         {
@@ -446,11 +418,11 @@
           "name": "Sports Supplier"
         },
         {
-          "slug": "gym-wholesale-2",
+          "slug": "gym-wholesale",
           "name": "Gym Wholesale"
         },
         {
-          "slug": "private-label-2",
+          "slug": "private-label",
           "name": "Private Label"
         }
       ],
@@ -477,10 +449,6 @@
         },
         {
           "slug": "dri-fit",
-          "name": "Dri-FIT"
-        },
-        {
-          "slug": "dri-fit-2",
           "name": "Dri-FIT"
         },
         {
@@ -640,7 +608,7 @@
           "name": "Label vs Custom"
         },
         {
-          "slug": "gym-private-label-2",
+          "slug": "gym-private-label",
           "name": "Gym Private Label"
         },
         {
@@ -694,7 +662,7 @@
           "name": "Plastisol Ink"
         },
         {
-          "slug": "print-methods-2",
+          "slug": "print-methods",
           "name": "Print Methods"
         },
         {

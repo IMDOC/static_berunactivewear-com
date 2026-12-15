@@ -50,10 +50,6 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/65563513-753f-40e2-82bd-f5ffa468fb3d.png",
       "tags": [
         {
-          "slug": "gym-wholesale-2",
-          "name": "Gym Wholesale"
-        },
-        {
           "slug": "gym-wholesale",
           "name": "Gym Wholesale"
         },
@@ -88,16 +84,12 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/9910d97f0c0683910914a6c8e577bf7a.webp",
       "tags": [
         {
-          "slug": "leotards-2",
+          "slug": "leotards",
           "name": "Leotards"
         },
         {
           "slug": "leotard",
           "name": "Leotard"
-        },
-        {
-          "slug": "leotards",
-          "name": "Leotards"
         },
         {
           "slug": "bodysuit",
@@ -172,7 +164,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/14d639b0-4764-444e-b068-d60ea19ee155.png",
       "tags": [
         {
-          "slug": "yoga-fabrics-2",
+          "slug": "yoga-fabrics",
           "name": "Yoga Fabrics"
         },
         {
@@ -190,10 +182,6 @@
         {
           "slug": "yoga-fit",
           "name": "Yoga Fit"
-        },
-        {
-          "slug": "yoga-fabrics",
-          "name": "Yoga Fabrics"
         },
         {
           "slug": "yoga-beginners",
@@ -306,10 +294,6 @@
           "name": "Wholesale Leggings"
         },
         {
-          "slug": "leggings-wholesale-3",
-          "name": "Leggings Wholesale"
-        },
-        {
           "slug": "wholesale-bulk",
           "name": "Wholesale Bulk"
         },
@@ -386,10 +370,6 @@
           "name": "Hunting UK"
         },
         {
-          "slug": "hunting-uk-2",
-          "name": "Hunting UK"
-        },
-        {
           "slug": "field-sports",
           "name": "Field Sports"
         },
@@ -421,10 +401,6 @@
         },
         {
           "slug": "yoga-oem",
-          "name": "Yoga OEM"
-        },
-        {
-          "slug": "yoga-oem-2",
           "name": "Yoga OEM"
         },
         {
@@ -606,10 +582,6 @@
         {
           "slug": "styling-tips",
           "name": "Styling Tips"
-        },
-        {
-          "slug": "leggings-style-2",
-          "name": "Leggings Style"
         }
       ],
       "readTime": "7 min read",
@@ -668,7 +640,7 @@
           "name": "PLS Manufacturer"
         },
         {
-          "slug": "low-moq-2",
+          "slug": "low-moq",
           "name": "Low MOQ"
         },
         {

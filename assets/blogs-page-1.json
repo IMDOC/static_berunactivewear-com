@@ -20,10 +20,6 @@
           "name": "Beginner Running"
         },
         {
-          "slug": "beginner-running-2",
-          "name": "Beginner Running"
-        },
-        {
           "slug": "anti-chafe",
           "name": "Anti-Chafe"
         },
@@ -172,11 +168,11 @@
           "name": "Women's Activewear"
         },
         {
-          "slug": "strength-training-2",
+          "slug": "strength-training",
           "name": "Strength Training"
         },
         {
-          "slug": "moisture-wicking-5",
+          "slug": "moisture-wicking-2",
           "name": "Moisture Wicking"
         },
         {
@@ -256,7 +252,7 @@
           "name": "Gym Activewear"
         },
         {
-          "slug": "dri-fit-6",
+          "slug": "dri-fit",
           "name": "Dri-FIT"
         },
         {
@@ -302,10 +298,6 @@
           "name": "Wholesale Activewear"
         },
         {
-          "slug": "bulk-activewear-2",
-          "name": "Bulk Activewear"
-        },
-        {
           "slug": "sports-bra-wholesale",
           "name": "Wholesale Sports Bras"
         },
@@ -344,7 +336,7 @@
           "name": "Breathable Fabric"
         },
         {
-          "slug": "compression-fabric-3",
+          "slug": "compression-fabric",
           "name": "Compression Fabric"
         },
         {
@@ -378,7 +370,7 @@
           "name": "Eco Swim"
         },
         {
-          "slug": "swimwear-trends-2",
+          "slug": "swimwear-trends",
           "name": "Swimwear Trends"
         },
         {
@@ -420,7 +412,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/dc15e51b-640e-41b1-9eb6-9c436ac7e45b.png",
       "tags": [
         {
-          "slug": "scrunch-leggings-2",
+          "slug": "scrunch-leggings",
           "name": "Scrunch Leggings"
         },
         {
@@ -428,11 +420,11 @@
           "name": "Leggings Supplier"
         },
         {
-          "slug": "leggings-wholesale-3",
+          "slug": "leggings-wholesale",
           "name": "Leggings Wholesale"
         },
         {
-          "slug": "seamless-leggings-2",
+          "slug": "seamless-leggings",
           "name": "Seamless Leggings"
         },
         {
@@ -440,7 +432,7 @@
           "name": "High Margin Leggings"
         },
         {
-          "slug": "leggings-oem-2",
+          "slug": "leggings-oem",
           "name": "Leggings OEM"
         },
         {
@@ -474,11 +466,11 @@
           "name": "Marathon Running"
         },
         {
-          "slug": "sku-matrix-2",
+          "slug": "sku-matrix",
           "name": "SKU Matrix"
         },
         {
-          "slug": "moisture-wicking-3",
+          "slug": "moisture-wicking-2",
           "name": "Moisture Wicking"
         },
         {
@@ -516,11 +508,7 @@
           "name": "Cold Weather"
         },
         {
-          "slug": "cold-weather-2",
-          "name": "Cold Weather"
-        },
-        {
-          "slug": "moisture-wicking-4",
+          "slug": "moisture-wicking-2",
           "name": "Moisture Wicking"
         },
         {
@@ -558,7 +546,7 @@
           "name": "Custom Gym Shorts"
         },
         {
-          "slug": "gym-private-label-2",
+          "slug": "gym-private-label",
           "name": "Gym Private Label"
         },
         {
@@ -592,7 +580,7 @@
           "name": "Minimalist Gym"
         },
         {
-          "slug": "womens-workout-2",
+          "slug": "womens-workout",
           "name": "Women's Workout"
         },
         {
@@ -604,7 +592,7 @@
           "name": "Bra Support"
         },
         {
-          "slug": "workout-fabric-2",
+          "slug": "workout-fabric",
           "name": "Workout Fabric"
         }
       ],
@@ -642,7 +630,7 @@
           "name": "Yoga Pants MOQ"
         },
         {
-          "slug": "yoga-oem-3",
+          "slug": "yoga-oem",
           "name": "Yoga OEM"
         }
       ],
@@ -702,15 +690,7 @@
           "name": "Swimwear Sales"
         },
         {
-          "slug": "swimwear-sales-2",
-          "name": "Swimwear Sales"
-        },
-        {
           "slug": "swimwear-fit",
-          "name": "Swimwear Fit"
-        },
-        {
-          "slug": "swimwear-fit-2",
           "name": "Swimwear Fit"
         },
         {

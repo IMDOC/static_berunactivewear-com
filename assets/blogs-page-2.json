@@ -16,7 +16,7 @@
           "name": "Body Type Gym"
         },
         {
-          "slug": "mens-gym-wear-3",
+          "slug": "mens-gym-wear",
           "name": "Men's Gym Wear"
         },
         {
@@ -46,7 +46,7 @@
           "name": "Yoga Pants Cost"
         },
         {
-          "slug": "custom-yoga-2",
+          "slug": "custom-yoga",
           "name": "Custom Yoga"
         },
         {
@@ -109,7 +109,7 @@
           "name": "Workout Retailers"
         },
         {
-          "slug": "fitness-trends-2",
+          "slug": "fitness-trends",
           "name": "Fitness Trends"
         },
         {
@@ -236,20 +236,12 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/11e7130a49c12637cee6fe53513d0185.webp",
       "tags": [
         {
-          "slug": "aeroready-3",
-          "name": "AEROREADY"
-        },
-        {
-          "slug": "aeroready-heat-rdy-2",
-          "name": "Aeroready vs Heat.Rdy"
-        },
-        {
           "slug": "aeroready",
           "name": "Aeroready"
         },
         {
-          "slug": "aeroready-2",
-          "name": "Aeroready"
+          "slug": "aeroready-heat-rdy",
+          "name": "Aeroready vs Heat.Rdy"
         },
         {
           "slug": "heat-rdy",
@@ -274,7 +266,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/fa46540109f625de7079b3aee39704aa.webp",
       "tags": [
         {
-          "slug": "alo-leggings-2",
+          "slug": "alo-leggings",
           "name": "Alo Leggings"
         },
         {
@@ -284,10 +276,6 @@
         {
           "slug": "alo-airlift",
           "name": "Alo Airlift"
-        },
-        {
-          "slug": "alo-leggings",
-          "name": "Alo Leggings"
         }
       ],
       "readTime": "7 min read",
@@ -308,24 +296,12 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/db6cc89462c47a121172b56c1f60da56.webp",
       "tags": [
         {
-          "slug": "compression-fabric-4",
-          "name": "Compression Fabric"
-        },
-        {
           "slug": "compression-fabric",
-          "name": "Compression Fabric"
-        },
-        {
-          "slug": "compression-fabric-2",
           "name": "Compression Fabric"
         },
         {
           "slug": "nylon-poly",
           "name": "Nylon & Polyester"
-        },
-        {
-          "slug": "compression-fabric-3",
-          "name": "Compression Fabric"
         },
         {
           "slug": "compression-tights",
@@ -360,10 +336,6 @@
         {
           "slug": "adapt-leggings",
           "name": "Adapt Leggings"
-        },
-        {
-          "slug": "gymshark-leggings-2",
-          "name": "Gymshark Leggings"
         }
       ],
       "readTime": "7 min read",
@@ -386,10 +358,6 @@
         {
           "slug": "training-leggings",
           "name": "Training Leggings"
-        },
-        {
-          "slug": "align-vs-wunder",
-          "name": "Align vs Wunder"
         },
         {
           "slug": "align-wunder",
@@ -426,16 +394,8 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/84ed9a50a7c19fd82ca114eac3a4b67a.webp",
       "tags": [
         {
-          "slug": "dri-fit-5",
+          "slug": "dri-fit",
           "name": "Dri-FIT"
-        },
-        {
-          "slug": "dri-fit-3",
-          "name": "Dri-Fit"
-        },
-        {
-          "slug": "dri-fit-4",
-          "name": "Dri-Fit"
         },
         {
           "slug": "breathable-run",
@@ -472,10 +432,6 @@
           "name": "HeatGear & ColdGear"
         },
         {
-          "slug": "heatgear-coldgear-2",
-          "name": "HeatGear & ColdGear"
-        },
-        {
           "slug": "ua-baselayer",
           "name": "UA Base Layer"
         },
@@ -506,7 +462,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/6f6a97e4-0016-4a6e-bca5-df97ee034426.png",
       "tags": [
         {
-          "slug": "vuori-shorts-2",
+          "slug": "vuori-shorts",
           "name": "Vuori Shorts"
         },
         {
@@ -514,16 +470,8 @@
           "name": "Vuori Kore"
         },
         {
-          "slug": "vuori-kore-2",
-          "name": "Vuori Kore"
-        },
-        {
           "slug": "vuori-banks",
           "name": "Vuori Banks"
-        },
-        {
-          "slug": "vuori-shorts",
-          "name": "Vuori Shorts"
         }
       ],
       "readTime": "7 min read",
@@ -544,15 +492,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/a2b1e27f-29e5-410d-98de-9c6b1d404f05.png",
       "tags": [
         {
-          "slug": "premium-gymwear-3",
-          "name": "Premium Gymwear"
-        },
-        {
           "slug": "premium-gymwear",
-          "name": "Premium Gymwear"
-        },
-        {
-          "slug": "premium-gymwear-2",
           "name": "Premium Gymwear"
         },
         {
@@ -624,14 +564,6 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/f31b882a-3952-4fa0-8482-4e07ee94292d.png",
       "tags": [
         {
-          "slug": "oem-vs-odm-2",
-          "name": "OEM vs ODM"
-        },
-        {
-          "slug": "oem-vs-odm",
-          "name": "OEM vs ODM"
-        },
-        {
           "slug": "oem-odm-2",
           "name": "OEM vs ODM"
         },
@@ -640,7 +572,7 @@
           "name": "ODM Cost"
         },
         {
-          "slug": "activewear-oem-2",
+          "slug": "activewear-oem",
           "name": "Activewear OEM"
         },
         {
@@ -708,7 +640,7 @@
       "thumbnail": "https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/a303d3b6-d9ce-4723-a24d-aa7c700e76c9.png",
       "tags": [
         {
-          "slug": "perf-fabric-3",
+          "slug": "perf-fabric",
           "name": "Perf Fabric"
         },
         {
@@ -734,10 +666,6 @@
         {
           "slug": "breathable-fabric",
           "name": "Breathable Fabric"
-        },
-        {
-          "slug": "perf-fabric-2",
-          "name": "Perf Fabric"
         }
       ],
       "readTime": "7 min read",
