@@ -6,42 +6,37 @@
     {
       "name": "Manufacturing",
       "slug": "manufacturing",
-      "count": 9
+      "count": 16
     },
     {
       "name": "Fabric Technology",
       "slug": "fabric-technology",
-      "count": 3
+      "count": 8
     },
     {
       "name": "Sourcing Guides",
       "slug": "sourcing-guides",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Sportswear Categories",
       "slug": "sportswear-categories",
-      "count": 0
+      "count": 27
     },
     {
       "name": "Industry Trends",
       "slug": "industry-trends",
-      "count": 1
-    },
-    {
-      "name": "Category Object",
-      "slug": "category-object",
-      "count": 54
+      "count": 6
     },
     {
       "name": "Printing Techniques",
       "slug": "printing-techniques",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Brand Style Reviews",
       "slug": "brand-style-reviews",
-      "count": 7
+      "count": 15
     }
   ],
   "latestUpdate": "2026-08-25"
