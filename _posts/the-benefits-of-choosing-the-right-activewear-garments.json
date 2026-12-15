@@ -27,7 +27,44 @@
     "meta_description": "Discover how the right activewear fabrics fix chafing, overheating, and see-through leggings so you can train harder in comfort that lasts.",
     "canonical_url": "https://berunactivewear.com/the-benefits-of-choosing-the-right-activewear-garments"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/the-benefits-of-choosing-the-right-activewear-garments"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/fwyd-khtyr-mlbs-llyq-lbdny-lmnsb"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/akuteihuueaxuan-hinomerituto-xi-han-su-gan-tong-qi-xing-ya-suo-dong-kiyasusa-nai"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/vantaggi-di-scegliere-i-giusti-capi-di-abbigliamento-sportivo"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/beneficios-de-escolher-as-roupas-de-treino-certas"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/die-vorteile-der-richtigen-activewear-bekleidung"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/les-avantages-de-choisir-les-bons-vetements-de-sport"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/ropa-deportiva-guia-definitiva-para-elegir-la-que-realmente-funciona"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/the-benefits-of-choosing-the-right-activewear-garments"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

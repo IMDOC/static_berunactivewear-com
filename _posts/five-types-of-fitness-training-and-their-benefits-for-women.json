@@ -27,7 +27,44 @@
     "meta_description": "Discover five key types of fitness training — strength, cardio, HIIT, yoga, and functional — and why each one works uniquely with the female body.",
     "canonical_url": "https://berunactivewear.com/five-types-of-fitness-training-and-their-benefits-for-women"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/five-types-of-fitness-training-and-their-benefits-for-women"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/khms-nw-mn-tdrybt-llyq-lbdny-wfwydh-llmr"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/nu-xing-notamenohuitutonesutoreninku5zhong-lei-tosonoxiao-guo-ke-xue-de-gen-ju"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/cinque-tipi-di-allenamento-fitness-e-i-loro-benefici-per-le-donne"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/cinco-tipos-de-treino-fitness-e-seus-beneficios-para-mulheres"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/funf-trainingsarten-und-ihre-vorteile-fur-frauen"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/cinq-types-d-entrainement-physique-et-leurs-bienfaits-pour-les-femmes"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/cinco-tipos-de-entrenamiento-fisico-y-sus-beneficios-para-mujeres"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/five-types-of-fitness-training-and-their-benefits-for-women"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

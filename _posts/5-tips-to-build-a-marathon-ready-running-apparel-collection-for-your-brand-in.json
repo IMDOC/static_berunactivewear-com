@@ -27,7 +27,44 @@
     "meta_description": "A 5-step framework to build a marathon-ready running apparel collection for 2026: SKU matrix, fabric specs, wear-testing, and launch timing.",
     "canonical_url": "https://berunactivewear.com/5-tips-to-build-a-marathon-ready-running-apparel-collection-for-your-brand-in"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/5-tips-to-build-a-marathon-ready-running-apparel-collection-for-your-brand-in"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/5-nsyh-lbn-mjmw-mlbs-jry-llmrthwn-jhz-l-lmtk-ltjry-fy-2026"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/2026nian-marasondui-ying-ranninkuaharerukorekusiyonwohurantotecheng-gong"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/5-consigli-per-costruire-una-collezione-di-abbigliamento-da-corsa-pronta-per-la"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/5-dicas-para-montar-uma-colecao-de-roupas-de-corrida-para-maratona-para-sua"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/5-schritte-zum-aufbau-einer-marathon-tauglichen-laufbekleidungskollektion-fur"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/5-conseils-pour-constituer-une-collection-de-tenues-de-marathon-pour-votre"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/5-claves-para-crear-tu-coleccion-de-ropa-para-maraton-en-2026"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/5-tips-to-build-a-marathon-ready-running-apparel-collection-for-your-brand-in"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

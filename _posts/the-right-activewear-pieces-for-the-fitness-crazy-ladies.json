@@ -27,7 +27,44 @@
     "meta_description": "A workout-by-workout guide to picking the right activewear — from squat-proof leggings to sweat-proof HIIT layers and chafe-free running gear.",
     "canonical_url": "https://berunactivewear.com/the-right-activewear-pieces-for-the-fitness-crazy-ladies"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/the-right-activewear-pieces-for-the-fitness-crazy-ladies"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/qt-lmlbs-lrydy-lmnsb-llsydt-lmhwwst-bllyq"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/huitutonesunimeng-zhong-nanu-xing-notameno-ben-dang-nishi-eruakuteihuueanoxuan"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/abbigliamento-fitness-donna-i-capisaldi-per-allenarsi-al-meglio"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/pecas-certas-de-activewear-para-mulheres-viciadas-em-fitness"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/die-richtige-activewear-fur-fitnessverruckte-frauen-perfekte-passform-fur-jeden"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/les-pieces-de-sportswear-parfaites-pour-les-femmes-accros-au-fitness"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/las-prendas-activas-ideales-para-las-mujeres-apasionadas-del-fitness"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/the-right-activewear-pieces-for-the-fitness-crazy-ladies"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

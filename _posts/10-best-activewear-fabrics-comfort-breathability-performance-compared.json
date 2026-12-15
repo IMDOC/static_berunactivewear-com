@@ -29,7 +29,44 @@
     "meta_description": "Compare the 10 best activewear fabrics — polyester, nylon, spandex blends, merino wool & more. Find the right material for your workout, comfort, and durability needs.",
     "canonical_url": "https://berunactivewear.com/10-best-activewear-fabrics-comfort-breathability-performance-compared"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/10-best-activewear-fabrics-comfort-breathability-performance-compared"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/fdl-10-qmsh-mlbs-rydy-mqrn-shml-llrh-lthwy-wld"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/suhotuueasheng-di-10xuan-tong-qi-xing-xi-han-su-gan-nai-jiu-xing-woche-di-bi"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/10-migliori-tessuti-per-abbigliamento-sportivo-traspirabilita-comfort-e"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/10-melhores-tecidos-para-roupas-esportivas-respirabilidade-conforto-e-desempenho"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/die-10-besten-sportbekleidungsstoffe-im-vergleich-atmungsaktivitat-komfort"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/10-meilleurs-tissus-pour-vetements-de-sport-respirabilite-confort-et-performance"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/10-mejores-telas-para-ropa-deportiva-transpirabilidad-comodidad-y-rendimiento"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/10-best-activewear-fabrics-comfort-breathability-performance-compared"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

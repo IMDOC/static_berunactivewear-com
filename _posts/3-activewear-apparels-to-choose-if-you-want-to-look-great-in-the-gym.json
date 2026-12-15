@@ -26,7 +26,44 @@
     "meta_description": "Discover the 3 activewear essentials—Nike Dri-FIT tops, Under Armour HeatGear leggings, and more—that help you look sharp and perform better at the gym.",
     "canonical_url": "https://berunactivewear.com/3-activewear-apparels-to-choose-if-you-want-to-look-great-in-the-gym"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/3-activewear-apparels-to-choose-if-you-want-to-look-great-in-the-gym"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/3-nw-mn-mlbs-llyq-lbdny-ltbdw-ry-an-fy-sl-lryd"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/simutekatukoyokujian-eru-yan-xuan-akuteihuuea3xuan"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/3-capi-di-abbigliamento-fitness-per-un-look-vincente-in-palestra"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/3-roupas-esportivas-para-escolher-se-voce-quer-ficar-incrivel-na-academia"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/3-activewear-teile-fur-einen-top-look-im-fitnessstudio"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/3-vetements-de-sport-pour-avoir-fiere-allure-a-la-salle-de-gym"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/3-prendas-de-ropa-deportiva-para-lucir-genial-en-el-gimnasio"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/3-activewear-apparels-to-choose-if-you-want-to-look-great-in-the-gym"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [

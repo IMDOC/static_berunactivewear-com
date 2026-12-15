@@ -27,7 +27,44 @@
     "meta_description": "Discover the 12 best hunting clothing brands in the UK. Compare heritage labels, budget picks, and waterproof specialists for shoots, stalking, and wildfowling.",
     "canonical_url": "https://berunactivewear.com/top-12-best-hunting-clothing-brands-in-the-uk"
   },
-  "alternates": [],
+  "alternates": [
+    {
+      "lang": "en",
+      "url": "https://berunactivewear.com/top-12-best-hunting-clothing-brands-in-the-uk"
+    },
+    {
+      "lang": "ar",
+      "url": "https://sporttafsil.com/fdl-12-lm-tjry-lmlbs-lsyd-fy-lmmlk-lmthd"
+    },
+    {
+      "lang": "ja",
+      "url": "https://customsportja.com/ying-guo-hanteinkuueahuranto12xuan-huirutosuhotuxiang-keben-ge-kaito"
+    },
+    {
+      "lang": "it",
+      "url": "https://sportpersonalizzato.com/i-12-migliori-brand-di-abbigliamento-da-caccia-nel-regno-unito"
+    },
+    {
+      "lang": "pt",
+      "url": "https://esportepersonalizado.com/top-12-melhores-marcas-de-roupa-de-caca-no-reino-unido"
+    },
+    {
+      "lang": "de",
+      "url": "https://sportfertigung.com/die-12-besten-jagdbekleidungsmarken-in-grossbritannien"
+    },
+    {
+      "lang": "fr",
+      "url": "https://sportfabrication.com/top-12-meilleures-marques-de-vetements-de-chasse-au-royaume-uni"
+    },
+    {
+      "lang": "es",
+      "url": "https://sportpersonalizado.com/las-12-mejores-marcas-de-ropa-de-caza-en-el-reino-unido"
+    },
+    {
+      "lang": "x-default",
+      "url": "https://berunactivewear.com/top-12-best-hunting-clothing-brands-in-the-uk"
+    }
+  ],
   "plan": {
     "toc_enabled": true,
     "cta_blocks": [
