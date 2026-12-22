@@ -81,3 +81,6 @@
 /tag/strength-training-2  /tag/strength-training  301
 /tag/moisture-wicking-5  /tag/moisture-wicking-2  301
 /tag/beginner-running-2  /tag/beginner-running  301
+# ERP 文章里的「联系我们」按钮历史上写死了 /contact-us，本站的联系入口是 /contact（ERP 自动加，勿删）
+/contact-us /contact 301
+/contact-us.html /contact 301
