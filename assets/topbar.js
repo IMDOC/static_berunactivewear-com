@@ -9,10 +9,10 @@
       { icon: 'linkedin', url: 'https://www.linkedin.com/company/berun-active-wear', label: 'LinkedIn' }
     ],
 
-    message: 'WRAP Gold & OEKO-TEX audited factory · Quotes back within 24 hours',
+    message: 'Single-site factory · OEM/ODM/private label · QC records available during RFQ · 1-business-day reply',
 
     contacts: {
-      phone: '+86-138-0000-7212',
+      phone: '+86-159-0277-8636',
       email: 'sales@berunactivewear.com'
     },
 

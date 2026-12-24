@@ -6,9 +6,9 @@
     configFile: '/assets/footer-config.json',
 
     company: {
-      logo: '/assets/images/logo.svg',
+      logo: 'https://img.berunactivewear.com/assets/images/logo.svg',
       name: 'Berun Active Wear',
-      description: 'Custom activewear and sportswear manufacturer offering one-stop OEM/ODM production for global brands.',
+      description: 'Berun Active Wear is a Guangzhou-based custom activewear manufacturer and supply-chain partner for sportswear brands, distributors and private-label businesses around the world. From one vertically integrated factory — cutting, sewing, printing, QC and packing under a single roof — we turn your tech-pack into shipped, audited product for global buyers, and have done so since 2017.',
       socialLinks: [
         { icon: 'linkedin', url: 'https://www.linkedin.com/company/berun-active-wear', label: 'LinkedIn' }
       ]
@@ -34,7 +34,7 @@
     contact: {
       title: 'Contact Us',
       email: 'sales@berunactivewear.com',
-      phone: '+86-138-0000-7212',
+      phone: '+86-159-0277-8636',
       address: 'Guangzhou, China',
       hours: 'Mon-Fri 9AM-6PM (GMT+8)'
     },
