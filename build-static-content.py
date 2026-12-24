@@ -51,7 +51,7 @@ def escape_html(text) -> str:
 
 def generate_blog_cards_html(blogs_data: List[dict]) -> str:
     """生成博客第一页的静态卡片HTML"""
-    DEFAULT_THUMBNAIL = 'https://docerp.s3.us-west-1.amazonaws.com/images/p_14/d_default/372f5478573476c5de199e50a54e8b4e.webp'
+    DEFAULT_THUMBNAIL = 'https://img.berunactivewear.com/assets/images/hero/hero-factory-floor.webp'
 
     def format_date(date_string):
         """格式化日期"""
