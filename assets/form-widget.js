@@ -48,10 +48,10 @@
       namePlaceholder: 'Your full name',
       emailLabel: 'Email',
       emailPlaceholder: 'you@company.com',
-      phoneLabel: 'Phone / WhatsApp',
+      phoneLabel: 'Phone / WhatsApp (optional)',
       phonePlaceholder: '+1 555 000 0000',
       msgLabel: 'Message',
-      msgPlaceholder: 'Describe your project — product, quantities, timeline, tech-pack status.',
+      msgPlaceholder: 'Tell us what you need, how many, and when',
       button: 'Send Your Inquiry',
       sideKicker: 'RFQ handoff',
       sideHeading: 'What our team checks before replying',
@@ -254,8 +254,8 @@
             '<input class="fw-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
             '<div class="fw-fields">' +
               '<div class="fw-field">' +
-                '<label class="fw-label" for="' + uid + '-name">' + escapeHtml(t.nameLabel) + ' <span class="fw-req">*</span></label>' +
-                '<input class="fw-input" type="text" id="' + uid + '-name" name="name" required placeholder="' + escapeAttr(t.namePlaceholder) + '">' +
+                '<label class="fw-label" for="' + uid + '-name">' + escapeHtml(t.nameLabel) + '</label>' +
+                '<input class="fw-input" type="text" id="' + uid + '-name" name="name" placeholder="' + escapeAttr(t.namePlaceholder) + '">' +
               '</div>' +
               '<div class="fw-field">' +
                 '<label class="fw-label" for="' + uid + '-email">' + escapeHtml(t.emailLabel) + ' <span class="fw-req">*</span></label>' +
@@ -337,6 +337,7 @@
         domain: location.hostname,
         form_type: 'inquiry',
         page_url: location.href,
+        page_title: document.title,
         honeypot: '',
         submission_time: Math.floor((Date.now() - loadedAt) / 1000),
         form_data: {}

@@ -279,10 +279,10 @@
 <p style="font-size:0.85rem;color:#666;margin-bottom:14px;">Send your specs — we'll reply with a factory-direct quote in 24 hours.</p>
 <form class="inquiry-form" id="articleInquiryForm" style="display:flex;flex-direction:column;gap:10px;">
 <input autocomplete="off" name="website" style="display:none" tabindex="-1" type="text"/>
-<input class="form-control" name="name" placeholder="Your Name *" required="" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
+<input class="form-control" name="name" placeholder="Your Name" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
 <input class="form-control" name="email" placeholder="Email *" required="" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="email"/>
-<input class="form-control" name="company" placeholder="Company / Brand" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
-<textarea class="form-control" name="message" placeholder="What are you looking to produce? (fabric, MOQ, delivery)" rows="3" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
+<input class="form-control" name="phone" placeholder="Phone / WhatsApp (optional)" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="tel"/>
+<textarea class="form-control" name="message" placeholder="Tell us what you need, how many, and when *" required rows="3" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
 <button style="background:#1F2937;color:#fff;border:none;border-radius:6px;padding:10px;font-weight:600;cursor:pointer;" type="submit">Request Quote</button>
 </form>
 <script>
@@ -302,14 +302,15 @@
           body: JSON.stringify({
             domain: 'berunactivewear.com',
             form_type: 'inquiry',
-            form_data: { name: f.name.value, email: f.email.value, company: f.company.value, message: f.message.value },
+            form_data: { name: f.name.value, email: f.email.value, phone: f.phone.value, message: f.message.value },
             honeypot: f.website.value,
             submission_time: Math.floor((Date.now() - loaded)/1000),
             page_url: location.href,
+            page_title: document.title,
           })
         });
         var d = await r.json();
-        if (d.success) { alert('Thanks! We&#39;ll reply within 24 hours.'); f.reset(); }
+        if (d.success) { alert('Thanks! We’ll reply within 24 hours.'); f.reset(); }
         else alert('Submission failed: ' + (d.msg || 'unknown error'));
       } catch(err) { alert('Network error. Please try again.'); }
       finally { btn.disabled = false; btn.textContent = orig; }
@@ -324,7 +325,7 @@
 <!-- Footer plugin -->
 <div id="footer-container"></div>
 <script defer="" src="/assets/footer.js?v=2"></script>
-<script defer="" src="/assets/form-widget.js"></script>
+<script defer="" src="/assets/form-widget.js?v=2"></script>
 <!-- WhatsApp Widget -->
 <script>
     window.WhatsAppWidgetConfig = {

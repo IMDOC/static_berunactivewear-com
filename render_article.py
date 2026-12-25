@@ -386,10 +386,10 @@ def _ensure_inquiry_form(soup, brand_name: str = '', domain: str = ''):
   <p style="font-size:0.85rem;color:#666;margin-bottom:14px;">Send your specs — we&#39;ll reply with a factory-direct quote in 24 hours.</p>
   <form id="articleInquiryForm" class="inquiry-form" style="display:flex;flex-direction:column;gap:10px;">
     <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
-    <input type="text" name="name" placeholder="Your Name *" required class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;">
+    <input type="text" name="name" placeholder="Your Name" class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;">
     <input type="email" name="email" placeholder="Email *" required class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;">
-    <input type="text" name="company" placeholder="Company / Brand" class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;">
-    <textarea name="message" placeholder="What are you looking to produce? (fabric, MOQ, delivery)" rows="3" class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
+    <input type="tel" name="phone" placeholder="Phone / WhatsApp (optional)" class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;">
+    <textarea name="message" placeholder="Tell us what you need, how many, and when *" required rows="3" class="form-control" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
     <button type="submit" style="background:#1F2937;color:#fff;border:none;border-radius:6px;padding:10px;font-weight:600;cursor:pointer;">Request Quote</button>
   </form>
   <script>
@@ -409,14 +409,15 @@ def _ensure_inquiry_form(soup, brand_name: str = '', domain: str = ''):
           body: JSON.stringify({{
             domain: '{domain or "example.com"}',
             form_type: 'inquiry',
-            form_data: {{ name: f.name.value, email: f.email.value, company: f.company.value, message: f.message.value }},
+            form_data: {{ name: f.name.value, email: f.email.value, phone: f.phone.value, message: f.message.value }},
             honeypot: f.website.value,
             submission_time: Math.floor((Date.now() - loaded)/1000),
             page_url: location.href,
+            page_title: document.title,
           }})
         }});
         var d = await r.json();
-        if (d.success) {{ alert('Thanks! We&#39;ll reply within 24 hours.'); f.reset(); }}
+        if (d.success) {{ alert('Thanks! We’ll reply within 24 hours.'); f.reset(); }}
         else alert('Submission failed: ' + (d.msg || 'unknown error'));
       }} catch(err) {{ alert('Network error. Please try again.'); }}
       finally {{ btn.disabled = false; btn.textContent = orig; }}
