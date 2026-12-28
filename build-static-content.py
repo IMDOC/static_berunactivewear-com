@@ -248,7 +248,10 @@ def language_links():
     if not cfg.get('languages'):
         return
     only = set(cfg.get('only') or [])
-    slot = re.compile(r'(<div id="footer-container">\s*</div>)(?:\n' + LANG_START + r'.*?' + LANG_END + r')?', re.S)
+    mark = re.compile(r'\n?' + LANG_START + r'.*?' + LANG_END, re.S)
+    slot = re.compile(r'<div id="footer-container">\s*</div>')
+    # 主站页源码里另有一份静态页脚，排在占位后面：语言条要放在它后面，才会在整页最底下
+    static = re.compile(r'<footer id="site-footer".*?</footer>', re.S)
     seen = changed = 0
     for folder, subs, files in os.walk('.'):
         subs[:] = [d for d in subs if not d.startswith(('.', '_')) and d != 'assets']
@@ -265,9 +268,12 @@ def language_links():
             to = cfg.get('pages', {}).get(url, {})
             links = ''.join(f'<a href="{l["site"]}{to.get(l["lang"], "/")}" lang="{l["lang"]}" hreflang="{l["lang"]}">{escape_html(l["name"])}</a>' for l in cfg['languages'])
             block = f'{LANG_START}\n<nav class="lang-sites" aria-label="{escape_html(cfg["label"])}">{LANG_CSS}{links}</nav>\n{LANG_END}'
-            new, n = slot.subn(lambda m: m.group(1) + '\n' + block, old, count=1)
-            if not n:
+            page = mark.sub('', old)
+            ends = [m.end() for m in (slot.search(page), static.search(page)) if m]
+            if not ends:
                 continue
+            at = max(ends)
+            new = page[:at] + '\n' + block + page[at:]
             seen += 1
             if new != old:
                 with open(path, 'w', encoding='utf-8', newline='') as f:
