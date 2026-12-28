@@ -1,4 +1,4 @@
-# Team Uniform Customization — Per-Piece Personalization From Your Roster
+# Team Uniform Manufacturer — Per-Piece Personalization From Your Roster
 
 > custom team uniform manufacturer | ICP-D primary (coaches, club managers) | MOQ 50 pieces, 18-25 days
 
@@ -8,7 +8,7 @@
 
 **Eyebrow:** TEAM CUSTOMIZATION
 
-**H1:** Team Uniform Customization — Per-Piece Personalization From Your Roster
+**H1:** Team Uniform Manufacturer — Per-Piece Personalization From Your Roster
 
 **Sub:** Upload a roster CSV. Every jersey ships with the correct number, name, crest, and sponsor block — no manual file prep per piece.
 

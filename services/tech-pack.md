@@ -11,7 +11,7 @@ route: A
 > Our activewear tech pack service turns a sketch, sample, or reference photos into a graded pattern set and production spec — USD 220 flat, 7-14 days.
 
 ## 板块 1: Hero [full-bleed hero]
-**H2**: "Tech-Pack & Pattern Development — From Sketch to Production-Ready Spec"
+**H2**: "Factory Tech-Pack & Pattern Development — From Sketch to Production-Ready Spec"
 **Sub**: "Send a sample, sketch, or photos. 16 pattern-makers return a graded tech-pack in 7-14 days — USD 220, ready for bulk."
 **内容**:
   - eyebrow: "TECH-PACK & PATTERN SERVICE"
