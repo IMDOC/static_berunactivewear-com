@@ -51,6 +51,95 @@ SHELL_SKIP = {'blog.html', 'blogs.html', 'index.html', 'about-us.html', 'about.h
               'privacy.html', 'terms.html'}
 
 
+# 公告 #274（2026-12-28）：以前每篇文章的副标题、推特标题和描述都带着外壳页那篇的。新文章一律用自己的；
+# 名单里是修之前就上线的文章，等人批准前保持原样。批准后清空 DECK_LEGACY_SLUGS 再重建即可。
+DECK_LEGACY_SUBTITLE = "What you send, what you get back, and what each stage costs — sampling, MOQ, lead time, and quality, laid out for first-time buyers."
+DECK_LEGACY_TWITTER = ("Custom Activewear Manufacturing: From Tech-Pack to Bulk",
+                       "OEM vs ODM, tech-pack prep, USD 45 sampling, 100-pc MOQ, 35–42 day bulk lead time, and AQL 2.5 quality.",
+                       "7 min read")
+DECK_LEGACY_SLUGS = {
+    "10-best-activewear-fabrics-comfort-breathability-performance-compared",
+    "10-best-premium-gymwear-brands-in-uk-2026-guide",
+    "10-best-workout-leggings-for-activewear-brands-to-sell-in-2026-high-margin",
+    "3-activewear-apparels-to-choose-if-you-want-to-look-great-in-the-gym",
+    "3-pattern-trends-forecasting-that-you-need-to-try-on-yoga-pants",
+    "3-sports-bra-inspired-summer-looks-for-all-stylish-women-in-2026",
+    "3-things-not-to-wear-when-running-and-their-replacements",
+    "3-ways-activewear-retailers-can-increase-sales-in-2026",
+    "4-best-selling-apparel-products-private-label-manufacturers-should-offer-in-2026",
+    "4-reasons-performance-fabrics-matter-in-activewear",
+    "5-key-quality-control-steps-every-activewear-brand-should-follow",
+    "5-tips-to-build-a-marathon-ready-running-apparel-collection-for-your-brand-in",
+    "7-best-things-to-look-for-in-a-sports-apparel-wholesaler",
+    "a-guide-to-gym-wear-for-fashion-conscious-men",
+    "activewear-clothing-pieces-you-need-to-buy-in-bulk",
+    "adidas-aeroready-vs-heat-rdy-which-performance-apparel-technology-is-better",
+    "alo-airlift-vs-airbrush-leggings-what-s-the-difference",
+    "best-fabrics-for-compression-wear-what-delivers-the-right-support",
+    "best-fabrics-for-golf-apparel-in-2026-choosing-materials-for-comfort-performance",
+    "best-workout-clothing-styles-for-cold-weather-training-in-2026",
+    "can-you-wear-activewear-outside-the-gym-7-easy-styling-tips",
+    "china-vs-vietnam-sportswear-manufacturers-pros-cons-how-to-choose",
+    "custom-yoga-pants-to-order-from-your-manufacturers-today",
+    "dri-fit-vs-cotton-t-shirts-which-is-better-for-active-lifestyles",
+    "embroidery-vs-heat-seal-uniform-branding-pros-cons-best-uses",
+    "fab-leggings-that-are-perfect-for-your-new-year-style",
+    "fitness-apparel-trends-for-2026-what-brands-should-source-next",
+    "five-types-of-fitness-training-and-their-benefits-for-women",
+    "flatlock-vs-overlock-stitching-which-seam-is-better-for-compression-wear",
+    "gym-wear-sets-manufacturing-cost-moq-lead-time-a-complete-guide",
+    "gymshark-vital-vs-adapt-leggings-which-collection-offers-better-performance",
+    "heat-transfer-vs-screen-printing-which-logo-printing-method-lasts-longer",
+    "how-much-does-it-cost-to-start-a-custom-activewear-brand-in-2026-a-complete",
+    "how-to-choose-best-selling-designs-for-custom-gym-shorts-collections",
+    "how-to-choose-the-right-blank-clothing-manufacturer-for-your-brand",
+    "how-to-choose-the-right-women-s-bottom-wear",
+    "how-to-choose-the-right-workout-clothes-for-women",
+    "how-to-design-your-private-label-yoga-pants",
+    "how-to-pick-the-right-swimwear-for-women-this-summer",
+    "lululemon-align-vs-wunder-train-leggings-which-is-better-for-different-training",
+    "must-have-running-gears-for-all-the-apprentices",
+    "nike-dri-fit-breathe-run-t-shirt-review-2026-features-benefits-is-it-worth",
+    "oem-vs-odm-which-manufacturing-model-is-more-cost-effective",
+    "physique-vs-bodybuilding-key-differences-in-training-diet-and-competition",
+    "private-label-vs-custom-activewear-which-model-is-better-for-startups",
+    "seamless-vs-cut-and-sew-activewear-which-manufacturing-method-is-better",
+    "sportswear-factory-vs-trading-company-which-is-better-for-for-your-brand",
+    "start-your-private-label-activewear-brand-in-2026-5-simple-tips",
+    "sublimation-vs-screen-printing-which-printing-method-is-better-for-custom-t",
+    "the-benefits-of-choosing-the-right-activewear-garments",
+    "the-best-workout-gear-that-retailers-should-invest-in-2026",
+    "the-hip-and-happening-workout-leggings-wholesale-range-to-die-for",
+    "the-hot-swimwear-trends-to-burn-poolside-this-2024",
+    "the-hottest-swimwear-wholesale-trends-to-watch-out-for-this-summer-2026",
+    "the-right-activewear-pieces-for-the-fitness-crazy-ladies",
+    "the-topmost-wholesale-yoga-clothing-pieces-for-the-ultimate-yoga-this-fall",
+    "top-10-fitness-clothing-manufacturers-in-italy-for-luxury-brands",
+    "top-10-gym-clothing-pieces-women-are-buying-most-in-2026",
+    "top-12-best-hunting-clothing-brands-in-the-uk",
+    "top-12-custom-athletic-clothing-manufacturers-in-usa",
+    "top-3-high-support-sports-bra-designs-your-collection-needs",
+    "top-5-proven-strategies-to-increase-swimwear-sales-in-2026",
+    "top-7-proven-ways-to-promote-and-sell-custom-activewear",
+    "top-8-sportswear-manufacturers-in-nigeria-2026-guide",
+    "top-9-yoga-wear-suppliers-in-china-a-bulk-buying-guide-for-brands",
+    "top-five-benefits-of-wearing-sweatpants-during-workout-for-men",
+    "top-seasonal-trends-for-australian-apparel-retail-stores",
+    "under-armour-heatgear-vs-coldgear-which-collection-performs-better-in-different",
+    "understanding-the-key-factors-of-the-growing-market-of-athletic-clothes",
+    "usa-vs-overseas-activewear-manufacturing-which-is-better-for-your-brand",
+    "vuori-kore-vs-banks-short-which-is-better-for-training-and-everyday-wear",
+    "what-retailers-need-to-know-before-choosing-a-wholesale-gym-clothing",
+    "what-to-wear-for-your-first-yoga-class",
+    "what-type-of-custom-yoga-clothing-collection-is-suitable-for-building-a-brand",
+    "why-leotards-are-making-a-comeback-in-fitness-and-dance-apparel",
+    "why-private-labelling-is-so-important-for-your-fitness-centre",
+    "why-the-fitness-apparel-industry-is-growing-faster-than-ever-in-2026",
+    "yoga-clothes-you-should-own-for-your-yoga-regime",
+    "yoga-clothing-guide-fabrics-fit-and-features-beginners-should-know",
+}
+
+
 def load_shell_template(site_root: Path, exclude_paths=None) -> str | None:
     """Shell template 选取顺序：
     1. 优先用 `_shell.html`（如果存在）— 专用种子文件，永远不被渲染覆盖
@@ -147,6 +236,18 @@ def _update_hero(soup, title: str, hero_image: str = '') -> None:
             if updated != text:
                 style.string = updated
                 break
+
+
+def _update_hero_subtitle(soup, text: str) -> None:
+    """大标题下的副标题：用本文自己的，⛔ 不能留着外壳页那篇文章的（公告 #274）。没有就清空。"""
+    sub = soup.select_one('.blog-hero .blog-hero-subtitle')
+    if not sub:
+        h1 = soup.select_one('.blog-hero h1')
+        if not h1 or not text:
+            return
+        sub = soup.new_tag('p', attrs={'class': 'blog-hero-subtitle'})
+        h1.insert_after(sub)
+    sub.string = text
 
 
 def _update_breadcrumb(soup, title: str, category: dict | None) -> None:
@@ -274,6 +375,13 @@ def _inject_head_meta(soup, post: dict) -> None:
     _upsert_meta(soup, key='og:description', value=meta_desc, attr='property')
     _upsert_meta(soup, key='og:image', value=hero, attr='property')
     _upsert_meta(soup, key='og:url', value=canonical, attr='property')
+    # 推特分享卡也按本文写，否则会留着外壳页那篇的标题和描述
+    tw_title, tw_desc, tw_read = DECK_LEGACY_TWITTER if post.get('slug') in DECK_LEGACY_SLUGS else (
+        title_tag, meta_desc or title_tag, f"{int(post.get('reading_minutes') or 0) or 5} min read")
+    _upsert_meta(soup, key='twitter:title', value=tw_title)
+    _upsert_meta(soup, key='twitter:description', value=tw_desc)
+    if soup.find('meta', attrs={'name': 'twitter:data1'}):
+        _upsert_meta(soup, key='twitter:data1', value=tw_read)
     _upsert_meta(soup, key='og:type', value='article', attr='property')
     _upsert_meta(soup, key='article:author', value=author.get('name', ''), attr='property')
     _upsert_meta(soup, key='article:section', value=category.get('name', ''), attr='property')
@@ -481,7 +589,7 @@ def _inject_plan_blocks(soup, post: dict, all_posts_by_slug: dict):
             title = html_escape(rp.get('title', ''))
             thumb = html_escape(rp.get('hero_image', ''))
             rel_html += (
-                f'<a href="/{slug}" class="related-posts-card">'
+                f'<a href="/{slug}" class="related-posts-card">' +
                 (f'<img src="{thumb}" alt="{title}" loading="lazy">' if thumb else '') +
                 f'<div class="related-posts-card-body"><h3>{title}</h3></div></a>'
             )
@@ -575,6 +683,9 @@ def render_article_from_json(post: dict, shell_html: str, all_posts_by_slug: dic
 
     _inject_article_body(soup, body)
     _update_hero(soup, title, post.get('hero_image', ''))
+    # 副标题默认 = 本文 meta description；JSON 里写了 "subtitle" 的用它
+    _update_hero_subtitle(soup, DECK_LEGACY_SUBTITLE if post.get('slug') in DECK_LEGACY_SLUGS else
+                          (post.get('subtitle') or (post.get('seo') or {}).get('meta_description') or '').strip())
     _update_breadcrumb(soup, title, post.get('category'))
     _update_meta_info(
         soup,
@@ -598,6 +709,23 @@ def render_article_from_json(post: dict, shell_html: str, all_posts_by_slug: dic
     _ensure_toc_script(soup)
 
     return str(soup)
+
+
+def _legacy_unchanged(path: Path, html: str) -> bool:
+    """名单里的老文章重渲染后内容和现有网页一样（只差属性顺序、空白、统计代码位置、全站共用块）→ 不重写，保持原文件（公告 #274）。"""
+    if not path.exists():
+        return False
+
+    def norm(text):
+        text = re.sub(r'<!-- GUIDE_SIDEBAR_START -->.*?<!-- GUIDE_SIDEBAR_END -->', '', text, flags=re.S)
+        soup = BeautifulSoup(text, 'lxml')
+        for box in soup.select('#topbar-container, #dynamic-menu-container, #footer-container, footer'):
+            box.clear()  # 全站共用的菜单和页脚由 build-static-content.py 统一换新
+        track = [t.extract().attrs for t in soup.find_all('script', src=re.compile(r'/assets/track[.]js'))]
+        return track, re.sub(r'\s+', ' ', str(soup)).replace('> <', '><')  # 统计代码只比内容，不比摆放位置
+
+    old = path.read_text(encoding='utf-8')
+    return old == html or norm(old) == norm(html)
 
 
 def build_articles_from_posts(site_root: Path) -> int:
@@ -640,7 +768,9 @@ def build_articles_from_posts(site_root: Path) -> int:
         try:
             html = render_article_from_json(post, shell, all_posts)
             html = re.sub(r'https?://www\.berunactivewear\.com(?![\w.-])', 'https://berunactivewear.com', html)  # p14-hostfix: 规范主机=裸域（2026-12-15 项目14整改）
-            (site_root / f'{slug}.html').write_text(html, encoding='utf-8')
+            out = site_root / f'{slug}.html'
+            if not (slug in DECK_LEGACY_SLUGS and _legacy_unchanged(out, html)):
+                out.write_text(html, encoding='utf-8')
             count += 1
         except Exception as e:
             import traceback

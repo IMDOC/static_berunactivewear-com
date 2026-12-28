@@ -277,6 +277,16 @@ def render_card(art: dict) -> str:
 </article>'''
 
 
+def ensure_tracking_script(page_html: str, root: Path) -> str:
+    """分类页/标签页由模板整页重写，模板里没有统计脚本；从首页取唯一来源补回（缺失就报错，不写死 id）。"""
+    if 'track.js' in page_html:
+        return page_html
+    m = re.search(r'<script\b[^>]*src="/assets/track\.js"[^>]*></script>', (root / 'index.html').read_text(encoding='utf-8'))
+    if not m:
+        raise SystemExit('ERROR: index.html 里找不到 track.js 统计脚本，无法给分类页/标签页补回')
+    return re.sub(r'</body>', lambda _: m.group(0) + '\n</body>', page_html, count=1, flags=re.IGNORECASE)
+
+
 def inject_between_markers(html: str, start: str, end: str, new_content: str) -> tuple[str, bool]:
     pattern = re.compile(re.escape(start) + r'[\s\S]*?' + re.escape(end))
     replacement = f'{start}\n{new_content}\n{end}'
@@ -547,6 +557,7 @@ def ssr_category_pages(root: Path, articles: list[dict], categories_manifest: di
         page_html, _ = inject_between_markers(page_html, '<!-- CATEGORY_SECTIONS_START -->', '<!-- CATEGORY_SECTIONS_END -->', sections_html)
 
         target = cat_dir / f'{slug}.html'
+        page_html = ensure_tracking_script(page_html, root)
         target.write_text(page_html, encoding='utf-8')
         updated += 1
     return updated
@@ -899,6 +910,7 @@ def build_tag_pages(root: Path, articles: list[dict], tags_manifest: dict, categ
         page_html, _ = inject_between_markers(page_html, '<!-- TAG_GRID_START -->', '<!-- TAG_GRID_END -->', cards)
 
         target = tag_dir / f'{slug}.html'
+        page_html = ensure_tracking_script(page_html, root)
         target.write_text(page_html, encoding='utf-8')
 
     return len(tags_manifest.get('tags', []))
