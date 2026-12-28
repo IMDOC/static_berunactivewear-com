@@ -1,0 +1,297 @@
+{
+ "label": "Choose language",
+ "languages": [
+  {
+   "lang": "es",
+   "name": "Español",
+   "site": "https://sportpersonalizado.com"
+  },
+  {
+   "lang": "fr",
+   "name": "Français",
+   "site": "https://sportfabrication.com"
+  },
+  {
+   "lang": "de",
+   "name": "Deutsch",
+   "site": "https://sportfertigung.com"
+  },
+  {
+   "lang": "pt",
+   "name": "Português",
+   "site": "https://esportepersonalizado.com"
+  },
+  {
+   "lang": "it",
+   "name": "Italiano",
+   "site": "https://sportpersonalizzato.com"
+  },
+  {
+   "lang": "ja",
+   "name": "日本語",
+   "site": "https://customsportja.com"
+  },
+  {
+   "lang": "ar",
+   "name": "العربية",
+   "site": "https://sporttafsil.com"
+  }
+ ],
+ "pages": {
+  "/basketball-apparel-manufacturer": {
+   "es": "/fabricante-ropa-baloncesto",
+   "fr": "/fabricant-vetements-basketball",
+   "de": "/hersteller-basketballbekleidung",
+   "pt": "/fabricante-roupas-basquete",
+   "it": "/produttore-abbigliamento-basket",
+   "ja": "/basketball-wear-oem",
+   "ar": "/basketball-wear-oem"
+  },
+  "/custom-compression-clothing": {
+   "es": "/ropa-compresion-personalizada",
+   "fr": "/vetements-compression-personnalises",
+   "de": "/kompressionsbekleidung-nach-mass",
+   "pt": "/roupas-compressao-personalizadas",
+   "it": "/abbigliamento-compressione-personalizzato",
+   "ja": "/compression-wear-oem",
+   "ar": "/compression-wear-oem"
+  },
+  "/custom-mens-hoodies-manufacturer": {
+   "es": "/fabricante-sudaderas-hombre-personalizadas",
+   "fr": "/fabricant-sweats-homme-personnalises",
+   "de": "/hersteller-herren-hoodies",
+   "pt": "/fabricante-moletons-masculinos",
+   "it": "/produttore-felpe-uomo",
+   "ja": "/mens-hoodie-oem",
+   "ar": "/mens-hoodie-oem"
+  },
+  "/custom-streetwear-manufacturer": {
+   "es": "/fabricante-streetwear-personalizado",
+   "fr": "/fabricant-streetwear-personnalise",
+   "de": "/streetwear-hersteller",
+   "pt": "/fabricante-streetwear-personalizado",
+   "it": "/produttore-streetwear-personalizzato",
+   "ja": "/streetwear-oem",
+   "ar": "/streetwear-oem"
+  },
+  "/cycling-apparel-manufacturer": {
+   "es": "/fabricante-ropa-ciclismo",
+   "fr": "/fabricant-vetements-cyclisme",
+   "de": "/hersteller-radbekleidung",
+   "pt": "/fabricante-roupas-ciclismo",
+   "it": "/produttore-abbigliamento-ciclismo",
+   "ja": "/cycling-wear-oem",
+   "ar": "/cycling-wear-oem"
+  },
+  "/gym-clothing-manufacturer": {
+   "es": "/fabricante-ropa-gimnasio",
+   "fr": "/fabricant-vetements-fitness",
+   "de": "/hersteller-fitnessbekleidung",
+   "pt": "/fabricante-roupas-academia",
+   "it": "/produttore-abbigliamento-palestra",
+   "ja": "/gym-wear-oem",
+   "ar": "/gym-wear-oem"
+  },
+  "/products": {
+   "es": "/productos",
+   "fr": "/produits",
+   "de": "/produkte",
+   "pt": "/produtos",
+   "it": "/prodotti",
+   "ja": "/products",
+   "ar": "/products"
+  },
+  "/services": {
+   "es": "/servicios",
+   "fr": "/services",
+   "de": "/leistungen",
+   "pt": "/servicos",
+   "it": "/servizi",
+   "ja": "/services",
+   "ar": "/services"
+  },
+  "/soccer-apparel-manufacturer": {
+   "es": "/fabricante-ropa-futbol",
+   "fr": "/fabricant-vetements-football",
+   "de": "/hersteller-fussballbekleidung",
+   "pt": "/fabricante-roupas-futebol",
+   "it": "/produttore-abbigliamento-calcio",
+   "ja": "/soccer-wear-oem",
+   "ar": "/soccer-wear-oem"
+  },
+  "/wholesale-sports-bras": {
+   "es": "/sujetadores-deportivos-por-mayor",
+   "fr": "/brassieres-de-sport-en-gros",
+   "de": "/sport-bhs-grosshandel",
+   "pt": "/tops-esportivos-atacado",
+   "it": "/reggiseni-sportivi-ingrosso",
+   "ja": "/sports-bra-wholesale",
+   "ar": "/sports-bra-wholesale"
+  },
+  "/yoga-apparel-manufacturer": {
+   "es": "/fabricante-ropa-yoga",
+   "fr": "/fabricant-vetements-yoga",
+   "de": "/hersteller-yoga-bekleidung",
+   "pt": "/fabricante-roupas-yoga",
+   "it": "/produttore-abbigliamento-yoga",
+   "ja": "/yoga-wear-oem",
+   "ar": "/yoga-wear-oem"
+  },
+  "/about": {
+   "es": "/sobre-nosotros",
+   "fr": "/a-propos",
+   "de": "/ueber-uns",
+   "pt": "/sobre-nos",
+   "it": "/chi-siamo",
+   "ja": "/company",
+   "ar": "/company"
+  },
+  "/contact": {
+   "es": "/contacto",
+   "fr": "/contact",
+   "de": "/kontakt",
+   "pt": "/contato",
+   "it": "/contatti",
+   "ja": "/contact",
+   "ar": "/contact"
+  },
+  "/faq": {
+   "es": "/preguntas-frecuentes",
+   "fr": "/questions-frequentes",
+   "de": "/haeufige-fragen",
+   "pt": "/perguntas-frequentes",
+   "it": "/domande-frequenti",
+   "ja": "/faq",
+   "ar": "/faq"
+  },
+  "/products/accessories": {
+   "es": "/productos/accesorios",
+   "fr": "/produits/accessoires",
+   "de": "/produkte/zubehoer",
+   "pt": "/produtos/acessorios",
+   "it": "/prodotti/accessori",
+   "ja": "/products/accessories",
+   "ar": "/products/accessories"
+  },
+  "/products/athleisure": {
+   "es": "/productos/athleisure",
+   "fr": "/produits/athleisure",
+   "de": "/produkte/athleisure",
+   "pt": "/produtos/athleisure",
+   "it": "/prodotti/athleisure",
+   "ja": "/products/athleisure",
+   "ar": "/products/athleisure"
+  },
+  "/products/outdoor-running": {
+   "es": "/productos/running-aire-libre",
+   "fr": "/produits/running-plein-air",
+   "de": "/produkte/outdoor-running",
+   "pt": "/produtos/corrida-outdoor",
+   "it": "/prodotti/corsa-outdoor",
+   "ja": "/products/running",
+   "ar": "/products/running"
+  },
+  "/products/team-club": {
+   "es": "/productos/ropa-equipos-clubes",
+   "fr": "/produits/equipes-clubs",
+   "de": "/produkte/teams-vereine",
+   "pt": "/produtos/times-clubes",
+   "it": "/prodotti/squadre-club",
+   "ja": "/products/team",
+   "ar": "/products/team"
+  },
+  "/products/training-performance": {
+   "es": "/productos/ropa-entrenamiento-rendimiento",
+   "fr": "/produits/entrainement-performance",
+   "de": "/produkte/training-performance",
+   "pt": "/produtos/treino-performance",
+   "it": "/prodotti/allenamento-performance",
+   "ja": "/products/training",
+   "ar": "/products/training"
+  },
+  "/services/odm": {
+   "es": "/servicios/fabricacion-odm",
+   "fr": "/services/fabrication-odm",
+   "de": "/leistungen/odm-fertigung",
+   "pt": "/servicos/fabricacao-odm",
+   "it": "/servizi/produzione-odm",
+   "ja": "/services/odm",
+   "ar": "/services/odm"
+  },
+  "/services/oem": {
+   "es": "/servicios/fabricacion-oem",
+   "fr": "/services/fabrication-oem",
+   "de": "/leistungen/oem-fertigung",
+   "pt": "/servicos/fabricacao-oem",
+   "it": "/servizi/produzione-oem",
+   "ja": "/services/oem",
+   "ar": "/services/oem"
+  },
+  "/services/printing": {
+   "es": "/servicios/estampado",
+   "fr": "/services/impression-broderie",
+   "de": "/leistungen/druck-stickerei",
+   "pt": "/servicos/estampa-bordado",
+   "it": "/servizi/stampa-ricamo",
+   "ja": "/services/printing",
+   "ar": "/services/printing"
+  },
+  "/services/private-label": {
+   "es": "/servicios/etiqueta-privada",
+   "fr": "/services/marque-blanche",
+   "de": "/leistungen/handelsmarke",
+   "pt": "/servicos/marca-propria",
+   "it": "/servizi/private-label",
+   "ja": "/services/private-label",
+   "ar": "/services/private-label"
+  },
+  "/services/sampling": {
+   "es": "/servicios/muestras",
+   "fr": "/services/echantillonnage",
+   "de": "/leistungen/musterfertigung",
+   "pt": "/servicos/amostragem",
+   "it": "/servizi/campionatura",
+   "ja": "/services/sampling",
+   "ar": "/services/sampling"
+  },
+  "/services/team-customization": {
+   "es": "/servicios/personalizacion-equipos",
+   "fr": "/services/personnalisation-equipes",
+   "de": "/leistungen/team-personalisierung",
+   "pt": "/servicos/personalizacao-times",
+   "it": "/servizi/personalizzazione-squadre",
+   "ja": "/services/team-customization",
+   "ar": "/services/team-customization"
+  },
+  "/services/tech-pack": {
+   "es": "/servicios/ficha-tecnica",
+   "fr": "/services/fiche-technique",
+   "de": "/leistungen/techpack-schnitt",
+   "pt": "/servicos/ficha-tecnica",
+   "it": "/servizi/scheda-tecnica",
+   "ja": "/services/tech-pack",
+   "ar": "/services/tech-pack"
+  },
+  "/services/wholesale": {
+   "es": "/servicios/mayorista",
+   "fr": "/services/vente-en-gros",
+   "de": "/leistungen/grosshandel",
+   "pt": "/servicos/atacado",
+   "it": "/servizi/ingrosso",
+   "ja": "/services/wholesale",
+   "ar": "/services/wholesale"
+  }
+ },
+ "only": [
+  "/",
+  "/yoga-apparel-manufacturer",
+  "/wholesale-sports-bras",
+  "/products",
+  "/products/outdoor-running",
+  "/services/private-label",
+  "/contact",
+  "/blog",
+  "/10-best-activewear-fabrics-comfort-breathability-performance-compared",
+  "/top-9-yoga-wear-suppliers-in-china-a-bulk-buying-guide-for-brands"
+ ]
+}

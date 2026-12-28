@@ -231,10 +231,62 @@ def main():
     print('=' * 40 + '\n')
 
 
+# ============ 选语言入口 ============
+
+LANG_START, LANG_END = '<!-- LANG_SITES_START -->', '<!-- LANG_SITES_END -->'
+
+
+def language_links():
+    """把 7 个外语站的链接写进每页页脚下面的源码（ERP #10283）。对照表：assets/language-sites.json。
+
+    首页和落地页去对方的同一页，其余页去对方首页；配置里有 only 时只处理列出的页。可重复运行，内容没变不写文件。
+    """
+    cfg_file = 'assets/language-sites.json'
+    if not os.path.exists(cfg_file):
+        return
+    cfg = read_json(cfg_file)
+    if not cfg.get('languages'):
+        return
+    only = set(cfg.get('only') or [])
+    slot = re.compile(r'(<div id="footer-container">\s*</div>)(?:\n' + LANG_START + r'.*?' + LANG_END + r')?', re.S)
+    seen = changed = 0
+    for folder, subs, files in os.walk('.'):
+        subs[:] = [d for d in subs if not d.startswith(('.', '_')) and d != 'assets']
+        for name in files:
+            if not name.endswith('.html'):
+                continue
+            path = os.path.join(folder, name)
+            url = '/' + os.path.relpath(path, '.').replace(os.sep, '/')[:-5]
+            url = '/' if url == '/index' else url
+            if only and url not in only:
+                continue
+            with open(path, 'r', encoding='utf-8', newline='') as f:
+                old = f.read()
+            to = cfg.get('pages', {}).get(url, {})
+            links = ''.join(f'<a href="{l["site"]}{to.get(l["lang"], "/")}" lang="{l["lang"]}" hreflang="{l["lang"]}">{escape_html(l["name"])}</a>' for l in cfg['languages'])
+            block = f'{LANG_START}\n<nav class="lang-sites" aria-label="{escape_html(cfg["label"])}">{LANG_CSS}{links}</nav>\n{LANG_END}'
+            new, n = slot.subn(lambda m: m.group(1) + '\n' + block, old, count=1)
+            if not n:
+                continue
+            seen += 1
+            if new != old:
+                with open(path, 'w', encoding='utf-8', newline='') as f:
+                    f.write(new)
+                changed += 1
+    print(f'选语言入口：{seen} 页，更新 {changed} 页')
+
+
+LANG_CSS = ('<style>.lang-sites{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;padding:14px 18px 22px;background:#101816}'
+            '.lang-sites a{padding:8px 10px;color:rgba(255,255,255,.78);font-size:14px;line-height:1.4;text-decoration:none}'
+            '.lang-sites a:hover,.lang-sites a:focus-visible{color:#fff;text-decoration:underline}'
+            '@media(max-width:768px){.lang-sites{padding-bottom:84px}}</style>')
+
+
 # ============ 执行 ============
 
 if __name__ == '__main__':
     try:
+        language_links()
         main()
     except KeyboardInterrupt:
         print('\n\n⚠️  用户中断操作')
