@@ -138,6 +138,19 @@ DECK_LEGACY_SLUGS = {
     "yoga-clothes-you-should-own-for-your-yoga-regime",
     "yoga-clothing-guide-fabrics-fit-and-features-beginners-should-know",
 }
+# 其中这些已批准只改副标题（阮总 2026-12-29「都改对」）：副标题用本文自己的，其余保持原样
+DECK_SUBTITLE_FIXED = {
+    "10-best-activewear-fabrics-comfort-breathability-performance-compared",
+    "10-best-premium-gymwear-brands-in-uk-2026-guide",
+    "10-best-workout-leggings-for-activewear-brands-to-sell-in-2026-high-margin",
+    "3-activewear-apparels-to-choose-if-you-want-to-look-great-in-the-gym",
+    "3-pattern-trends-forecasting-that-you-need-to-try-on-yoga-pants",
+    "3-sports-bra-inspired-summer-looks-for-all-stylish-women-in-2026",
+    "3-things-not-to-wear-when-running-and-their-replacements",
+    "3-ways-activewear-retailers-can-increase-sales-in-2026",
+    "4-best-selling-apparel-products-private-label-manufacturers-should-offer-in-2026",
+    "4-reasons-performance-fabrics-matter-in-activewear",
+}
 
 
 def load_shell_template(site_root: Path, exclude_paths=None) -> str | None:
@@ -684,7 +697,7 @@ def render_article_from_json(post: dict, shell_html: str, all_posts_by_slug: dic
     _inject_article_body(soup, body)
     _update_hero(soup, title, post.get('hero_image', ''))
     # 副标题默认 = 本文 meta description；JSON 里写了 "subtitle" 的用它
-    _update_hero_subtitle(soup, DECK_LEGACY_SUBTITLE if post.get('slug') in DECK_LEGACY_SLUGS else
+    _update_hero_subtitle(soup, DECK_LEGACY_SUBTITLE if post.get('slug') in DECK_LEGACY_SLUGS - DECK_SUBTITLE_FIXED else
                           (post.get('subtitle') or (post.get('seo') or {}).get('meta_description') or '').strip())
     _update_breadcrumb(soup, title, post.get('category'))
     _update_meta_info(
